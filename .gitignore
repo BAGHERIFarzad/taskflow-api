@@ -1,0 +1,26 @@
+## .NET gitignore
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.vscode/
+*.log
+*.swp
+
+## User secrets & sensitive config
+appsettings.*.json
+!appsettings.json
+!appsettings.Development.json
+secrets.json
+
+## EF migrations (keep in repo)
+# Migrations/
+
+## Docker
+.dockerignore
+*.env
+
+## OS
+.DS_Store
+Thumbs.db
